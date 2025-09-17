@@ -1,0 +1,19 @@
+p{
+    display: inline;
+    margin: 30px;
+
+}
+body{
+    background-image: url(back.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    
+    
+}
+.container{
+    text-align: left;
+    padding: 20px;
+}

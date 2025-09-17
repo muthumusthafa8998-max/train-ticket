@@ -1,0 +1,20 @@
+*{
+    text-align: center;
+}
+body{
+    background-image:url(paym.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.head{
+    background-color: brown;
+   margin: 100px;
+   border: 2px;
+   padding: 19px;
+   display: flex;
+   flex-direction: column;
+}
+a{
+    text-decoration: none;
+}

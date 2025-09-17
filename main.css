@@ -1,0 +1,77 @@
+body{
+background-image: url(tra.jpeg);   
+background-repeat: no-repeat; 
+background-position: center;
+background-size: cover;
+
+    
+    
+}
+.navl{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    padding-left: px;
+    margin: 10px;
+}    
+
+
+    
+a{
+    text-decoration: none;
+}
+.mainss{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 100vh;
+    
+}
+.box{
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 0 7px 20px rgba(10, 212, 60, 0.1);
+    border-radius:  10px;
+    background-color: rgb(13, 224, 59); 
+   
+    
+  
+}
+
+label{
+    margin-bottom: 10px;
+    font-weight: bold;
+    padding: 0px;
+    
+
+    
+}
+.form{
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:0 auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button :hover{
+    background-color: blue;
+}
+input[type="text"],
+input[type="date"] {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
